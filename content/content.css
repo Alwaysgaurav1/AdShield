@@ -1,0 +1,114 @@
+/* AdShield — Instant CSS Ad Hiding (loads before JS) */
+
+/* Google Ads */
+ins.adsbygoogle,
+[id^="google_ads_"],
+[id^="div-gpt-ad"],
+[data-google-query-id],
+.google-auto-placed,
+google-ad,
+#google_ads_frame {
+  display: none !important;
+  height: 0 !important;
+  overflow: hidden !important;
+}
+
+/* Generic ad containers */
+[class*="ad-container"],
+[class*="ad-wrapper"],
+[class*="ad-banner"],
+[class*="ad-slot"],
+[class*="ad-unit"],
+[class*="ad-block"],
+[class*="ad-placement"],
+[class*="ad-holder"],
+[class*="ad-frame"],
+[class*="ad-space"],
+[class*="adbox"],
+[class*="adsbox"],
+[class*="advert"],
+[class*="advertisement"] {
+  display: none !important;
+  height: 0 !important;
+  overflow: hidden !important;
+}
+
+/* Content recommendation widgets */
+[id^="taboola-"],
+.trc_related_container,
+[class*="taboola"],
+[id^="outbrain"],
+.OUTBRAIN,
+[class*="outbrain"],
+[data-widget-id*="mgid"],
+[id^="mgid"],
+[class*="revcontent"],
+[class*="zergnet"] {
+  display: none !important;
+  height: 0 !important;
+  overflow: hidden !important;
+}
+
+/* Ad iframes */
+iframe[src*="doubleclick"],
+iframe[src*="googlesyndication"],
+iframe[src*="advertising"],
+iframe[src*="adsrvr"],
+iframe[src*="adnxs"],
+iframe[id^="google_ads"],
+iframe[id*="ad_iframe"],
+iframe[name*="google_ads"] {
+  display: none !important;
+  height: 0 !important;
+  overflow: hidden !important;
+}
+
+/* Sticky/floating ads */
+[class*="sticky-ad"],
+[class*="stickyAd"],
+[class*="fixed-ad"],
+[class*="bottom-ad"],
+[class*="floating-ad"],
+[class*="sticky_ad"] {
+  display: none !important;
+  height: 0 !important;
+  overflow: hidden !important;
+}
+
+/* Sponsored content */
+[class*="sponsored-content"],
+[class*="promoted-content"],
+[data-ad],
+[data-ad-slot],
+[data-ad-client],
+[data-adunit],
+[data-dfp] {
+  display: none !important;
+  height: 0 !important;
+  overflow: hidden !important;
+}
+
+/* Cookie banners */
+[class*="cookie-banner"],
+[class*="cookie-consent"],
+[class*="cookie-notice"],
+[class*="cookie-bar"],
+[class*="gdpr-banner"],
+[class*="consent-banner"],
+[id*="cookie-banner"],
+[id*="cookie-consent"],
+[id*="cookieBanner"] {
+  display: none !important;
+  height: 0 !important;
+  overflow: hidden !important;
+}
+
+/* Push notification prompts */
+[class*="push-notification"],
+[class*="web-push"],
+[class*="notification-popup"],
+[class*="push-prompt"] {
+  display: none !important;
+  height: 0 !important;
+  overflow: hidden !important;
+}

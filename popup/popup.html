@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AdShield</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="popup-container">
+
+    <!-- Ambient background orbs -->
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+
+    <!-- Header -->
+    <header class="header">
+      <div class="shield-icon-wrap" id="shieldWrap">
+        <span class="shield-icon" id="shieldIcon">🛡️</span>
+        <div class="shield-ring"></div>
+      </div>
+      <div class="header-text">
+        <h1 class="title">AdShield</h1>
+        <p class="subtitle">Your Web Guardian</p>
+      </div>
+    </header>
+
+    <!-- Stats Dashboard -->
+    <section class="stats-dashboard">
+      <div class="stat-card stat-card-primary">
+        <div class="stat-label">Ads Blocked Today</div>
+        <div class="stat-value" id="todayCount">0</div>
+        <div class="stat-bar">
+          <div class="stat-bar-fill" id="todayBar"></div>
+        </div>
+      </div>
+      <div class="stat-row">
+        <div class="stat-card stat-card-small">
+          <div class="stat-label">All Time</div>
+          <div class="stat-value stat-value-small" id="totalCount">0</div>
+        </div>
+        <div class="stat-card stat-card-small">
+          <div class="stat-label">This Site</div>
+          <div class="stat-value stat-value-small" id="siteCount">0</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Protection Toggle -->
+    <section class="toggle-section">
+      <div class="toggle-card">
+        <div class="toggle-info">
+          <div class="toggle-status-dot" id="globalDot"></div>
+          <span class="toggle-label" id="globalLabel">Protection Active</span>
+        </div>
+        <label class="toggle-switch">
+          <input type="checkbox" id="globalToggle">
+          <span class="toggle-track">
+            <span class="toggle-thumb"></span>
+          </span>
+        </label>
+      </div>
+    </section>
+
+    <!-- Current Site Section -->
+    <section class="site-section">
+      <div class="site-card">
+        <div class="site-header">
+          <div class="site-favicon" id="siteFavicon">🌐</div>
+          <div class="site-info">
+            <div class="site-hostname" id="siteHostname">Loading...</div>
+            <div class="site-status" id="siteStatus">Protected</div>
+          </div>
+        </div>
+        <div class="site-toggle-row">
+          <span class="site-toggle-label" id="siteToggleLabel">Disable on this site</span>
+          <label class="toggle-switch toggle-switch-small">
+            <input type="checkbox" id="siteToggle">
+            <span class="toggle-track">
+              <span class="toggle-thumb"></span>
+            </span>
+          </label>
+        </div>
+      </div>
+    </section>
+
+    <!-- Power Tools -->
+    <section class="power-tools-section">
+      <div class="section-title">Power Tools</div>
+
+      <!-- Dark Mode -->
+      <div class="power-card power-card-dark" id="darkModeCard">
+        <div class="power-card-header">
+          <span class="power-card-icon">🌙</span>
+          <div class="power-card-info">
+            <div class="power-card-label">Force Dark Mode</div>
+            <div class="power-card-desc">Apply dark theme to any site</div>
+          </div>
+        </div>
+        <label class="toggle-switch toggle-switch-small">
+          <input type="checkbox" id="darkModeToggle">
+          <span class="toggle-track">
+            <span class="toggle-thumb"></span>
+          </span>
+        </label>
+      </div>
+
+      <!-- Focus Mode -->
+      <div class="power-card power-card-focus" id="focusModeCard">
+        <div class="power-card-header">
+          <span class="power-card-icon">🧘</span>
+          <div class="power-card-info">
+            <div class="power-card-label">Focus Mode</div>
+            <div class="power-card-desc">Remove all distractions</div>
+          </div>
+        </div>
+        <label class="toggle-switch toggle-switch-small">
+          <input type="checkbox" id="focusModeToggle">
+          <span class="toggle-track">
+            <span class="toggle-thumb"></span>
+          </span>
+        </label>
+      </div>
+
+      <!-- Element Sniper -->
+      <div class="power-card power-card-sniper">
+        <div class="power-card-header">
+          <span class="power-card-icon">🎯</span>
+          <div class="power-card-info">
+            <div class="power-card-label">Element Sniper</div>
+            <div class="power-card-desc">Click to block any element</div>
+          </div>
+        </div>
+        <button class="sniper-btn" id="sniperBtn">Activate Sniper</button>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <span class="footer-text">AdShield v1.0 • Protecting your browsing</span>
+    </footer>
+
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>

@@ -1,0 +1,39 @@
+/* AdShield — YouTube Ad CSS */
+
+/* Video player overlay ads */
+.ytp-ad-overlay-container,
+.ytp-ad-overlay-slot,
+.ytp-ad-overlay-image,
+.ytp-ad-text-overlay,
+.ytp-ad-action-interstitial,
+.ytp-ad-player-overlay-layout,
+.ytp-ad-player-overlay-flyout-cta,
+.ytp-ad-player-overlay,
+.ytp-ad-image-overlay {
+  display: none !important;
+}
+
+/* Feed / search / sidebar ads */
+ytd-ad-slot-renderer,
+ytd-promoted-sparkles-web-renderer,
+ytd-promoted-sparkles-text-search-renderer,
+ytd-display-ad-renderer,
+ytd-promoted-video-renderer,
+ytd-in-feed-ad-layout-renderer,
+ytd-banner-promo-renderer,
+ytd-brand-video-singleton-renderer,
+ytd-brand-video-shelf-renderer,
+ytd-masthead-ad-renderer,
+ytd-primetime-promo-renderer,
+ytd-merch-shelf-renderer,
+#masthead-ad,
+#player-ads,
+#panels ytd-ads-engagement-panel-content-renderer {
+  display: none !important;
+}
+
+/* Ad badge labels */
+.badge-style-type-ad,
+.ytp-ad-badge {
+  display: none !important;
+}
